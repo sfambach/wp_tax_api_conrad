@@ -19,7 +19,7 @@ final class Plugin
      * drift. A plain string — read before the modeller is loaded, it must name none of its classes (outage of 26.11.2026).
      * The modeller release with the Awin feed building block.
      */
-    public const MIN_MODELLER = '0.2.405';
+    public const MIN_MODELLER = '0.2.406';
 
     public static function boot(): void
     {

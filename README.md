@@ -12,8 +12,8 @@ Taxmod Stock with `breaks` (Lager #347)):**
   (filter `taxmod_supplier_offers`, D-1027 E6).
 - Search, loading, the kept list and the tab come from the modeller's building block (`Taxmod\WordPress\Import\AwinFeedTab`),
   shared with [Taxmod Reichelt](https://github.com/sfambach/wp_tax_api_reichelt): Conrad number, maker number or EAN first,
-  then name words; the feed's one price as a break from 1 (VAT included); downloaded only when asked and the list is older
-  than a day (D-1713: at most 3 a day), kept in `wp-content/taxmod-awin/conrad.tsv`.
+  then name words; the feed's one price as a break from 1 (VAT included); renewed every night at 04:00 (D-1780) and when
+  asked while the list is older than a day (D-1713: at most 3 downloads a day), kept in `wp-content/taxmod-awin/conrad.tsv`.
 - The tab «Conrad» joins the mail part of [Taxmod Mail Readers](https://github.com/sfambach/wp_tax_api_mailreaders), which
   reads Conrad's mails since D-1591.
 

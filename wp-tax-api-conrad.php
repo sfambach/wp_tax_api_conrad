@@ -21,6 +21,10 @@ if (! defined('ABSPATH')) {
     exit;
 }
 
+// The nightly renewal of the feed stops with the module (hook name written out: nothing of the module or the modeller is
+// loaded here; it is the modeller's AwinFeedTab::nightlyHook('conrad')).
+register_deactivation_hook(__FILE__, static fn () => wp_clear_scheduled_hook('taxmod_awin_nightly_conrad'));
+
 $taxapiconradAutoloader = __DIR__ . '/vendor/autoload.php';
 
 if (! is_readable($taxapiconradAutoloader)) {
