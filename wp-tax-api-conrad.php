@@ -2,8 +2,8 @@
 
 /**
  * Plugin Name:       Taxmod Conrad
- * Description:       Reads Conrad order mails from the mailbox of Taxmod Mail and hands them to the inbox of the Taxonomy Modeller.
- * Version:           0.0.2
+ * Description:       Conrad for the Taxonomy Modeller: prices from Conrad's product feed (Awin) for the purchasing page.
+ * Version:           0.0.3
  * Requires at least: 6.9
  * Requires PHP:      8.2
  * Author:            Stefan Fambach (SteFam), Claude (Anthropic AI)
@@ -20,6 +20,10 @@
 if (! defined('ABSPATH')) {
     exit;
 }
+
+// The nightly renewal of the feed stops with the module (hook name written out: nothing of the module or the modeller is
+// loaded here; it is the modeller's AwinFeedTab::nightlyHook('conrad')).
+register_deactivation_hook(__FILE__, static fn () => wp_clear_scheduled_hook('taxmod_awin_nightly_conrad'));
 
 $taxapiconradAutoloader = __DIR__ . '/vendor/autoload.php';
 
