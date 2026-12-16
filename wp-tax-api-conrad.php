@@ -2,7 +2,7 @@
 
 /**
  * Plugin Name:       Taxmod Conrad
- * Description:       Reads Conrad order mails from the mailbox of Taxmod Mail and hands them to the inbox of the Taxonomy Modeller.
+ * Description:       Conrad for the Taxonomy Modeller: prices from Conrad's product feed (Awin) for the purchasing page.
  * Version:           0.0.2
  * Requires at least: 6.9
  * Requires PHP:      8.2
