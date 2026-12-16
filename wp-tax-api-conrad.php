@@ -3,7 +3,7 @@
 /**
  * Plugin Name:       Taxmod Conrad
  * Description:       Conrad for the Taxonomy Modeller: prices from Conrad's product feed (Awin) for the purchasing page.
- * Version:           0.0.2
+ * Version:           0.0.3
  * Requires at least: 6.9
  * Requires PHP:      8.2
  * Author:            Stefan Fambach (SteFam), Claude (Anthropic AI)
